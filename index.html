@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>現代名言與時間生成器</title>
+    <style>
+        /* 簡單的 CSS 保持簡潔現代感 */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f4f7f6; /* 淺色背景 */
+            color: #333; /* 深色文字 */
+            margin: 0;
+            padding: 50px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            text-align: center;
+        }
+        .container {
+            background: white;
+            padding: 40px 60px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+            max-width: 600px;
+            width: 90%;
+        }
+        h1 {
+            color: #4CAF50;
+            margin-bottom: 25px;
+            font-weight: 300;
+        }
+        .quote {
+            font-size: 1.5em;
+            margin-bottom: 30px;
+            font-style: italic;
+            color: #555;
+        }
+        .time-box {
+            background-color: #e0f2f1;
+            padding: 15px;
+            border-radius: 8px;
+            font-size: 1.1em;
+            font-weight: bold;
+            color: #00796B;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🚀 雲端勵志語錄與伺服器時間 🚀</h1>
+        
+        <p class="quote">
+            "{{ quote }}"
+        </p>
+        
+        <div class="time-box">
+            <p>伺服器當前時間 (Cloud Run):</p>
+            <p>{{ server_time }}</p>
+        </div>
+        
+        <p style="margin-top: 40px; font-size: 0.9em; color: #aaa;">
+            此應用程式由 Vibe Coding 輔助生成，並部署於 Google Cloud Run。
+        </p>
+    </div>
+</body>
+</html>
